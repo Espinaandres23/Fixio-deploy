@@ -1,0 +1,13 @@
+{
+	"appId": "com.fixio.app",
+	"appName": "Fixio",
+	"webDir": "www",
+	"server": {
+		"url": "https://TU-DOMINIO.com",
+		"cleartext": false
+	},
+	"backgroundColor": "#0a1226",
+	"android": {
+		"allowMixedContent": false
+	}
+}
